@@ -1,0 +1,62 @@
+[
+    {
+        "name": "JAS O. MAHILOM",
+        "id": "25-19981",
+        "course": "BSIT",
+        "subjects": [
+            {
+                "subject": "INTEGRAL",
+                "grade": 98.0
+            },
+            {
+                "subject": "ADVANCED",
+                "grade": 85.0
+            }
+        ]
+    },
+    {
+        "name": "lance andrei managa",
+        "id": "25-18891",
+        "course": "wala",
+        "subjects": [
+            {
+                "subject": "math",
+                "grade": 65.0
+            },
+            {
+                "subject": "science",
+                "grade": 68.0
+            }
+        ]
+    },
+    {
+        "name": "luigi maranan",
+        "id": "25-16678",
+        "course": "bsit",
+        "subjects": [
+            {
+                "subject": "sts",
+                "grade": 75.0
+            },
+            {
+                "subject": "path-fit",
+                "grade": 87.0
+            }
+        ]
+    },
+    {
+        "name": "jas mahilom",
+        "id": "25-19981",
+        "course": "bist",
+        "subjects": [
+            {
+                "subject": "advance",
+                "grade": 95.0
+            },
+            {
+                "subject": "integ",
+                "grade": 87.0
+            }
+        ]
+    }
+]
